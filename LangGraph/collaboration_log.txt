@@ -1,0 +1,55 @@
+﻿--- Robust Code Team (Dev -> QA -> Dev Loop) ---
+Task: Write a Python function that takes two numbers and returns their sum. Include an example that prints the result.
+
+[Developer Code]:
+def sum_numbers(a, b):
+  """
+  This function takes two numbers and returns their sum.
+  """
+  return a + b
+
+if __name__ == "__main__":
+  num1 = 5
+  num2 = 3
+  result = sum_numbers(num1, num2)
+  print(f"The sum of {num1} and {num2} is: {result}")
+
+[Developer Code]:
+def sum_numbers(a, b):
+  """
+  This function takes two numbers and returns their sum.
+  """
+  return a + b
+
+if __name__ == "__main__":
+  num1 = 5
+  num2 = 3
+  result = sum_numbers(num1, num2)
+  print(f"The sum of {num1} and {num2} is: {result}")
+
+--- Paused before ('QA_Engineer',) ---
+Proceed with QA? (yes/no): yes
+
+[Developer Code]:
+def sum_numbers(a, b):
+  """
+  This function takes two numbers and returns their sum.
+  """
+  return a + b
+
+if __name__ == "__main__":
+  num1 = 5
+  num2 = 3
+  result = sum_numbers(num1, num2)
+  print(f"The sum of {num1} and {num2} is: {result}")
+
+[QA] Running code test...
+Python REPL can execute arbitrary code. Use with caution.
+
+[QA Review]: Status: APPROVED. Code is valid and runs correctly.
+
+[QA Review]: Status: APPROVED. Code is valid and runs correctly.
+
+--- ✅ Task Complete ---
+
+[System]: Approved code saved to 'solution.py'
